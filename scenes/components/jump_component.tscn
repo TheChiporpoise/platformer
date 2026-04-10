@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dccntg5yxp5dg"]
+
+[ext_resource type="Script" uid="uid://caocbpfogefyq" path="res://scenes/components/jump_component.gd" id="1_hg34l"]
+
+[node name="JumpComponent" type="Node" unique_id=1757213815]
+script = ExtResource("1_hg34l")

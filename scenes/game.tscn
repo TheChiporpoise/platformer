@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://b1uot63srpf2q"]
+
+[ext_resource type="Script" uid="uid://bul8bic6ck2rc" path="res://scripts/game.gd" id="1_uwrxv"]
+[ext_resource type="PackedScene" uid="uid://b1duimfhjsmmq" path="res://assets/objects/ground/ground.tscn" id="2_lbhrr"]
+[ext_resource type="Texture2D" uid="uid://ddmk3lsoqd2oy" path="res://assets/background/background.png" id="3_iywne"]
+[ext_resource type="PackedScene" uid="uid://p8p1q6o4d1yy" path="res://assets/objects/platform/platform.tscn" id="4_iywne"]
+[ext_resource type="PackedScene" uid="uid://pbmoqjvodepq" path="res://scenes/player.tscn" id="4_p57ef"]
+
+[node name="Game" type="Node2D" unique_id=743117101]
+script = ExtResource("1_uwrxv")
+
+[node name="World" type="Node2D" parent="." unique_id=1490743073]
+
+[node name="Level" type="Node2D" parent="World" unique_id=1371490587]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="World/Level" unique_id=568249797]
+
+[node name="Ground" parent="World/Level" unique_id=1396297963 instance=ExtResource("2_lbhrr")]
+z_index = 1
+position = Vector2(160, 170)
+
+[node name="Background" type="Sprite2D" parent="World/Level" unique_id=1197082010]
+z_index = -1
+position = Vector2(160, 90)
+texture = ExtResource("3_iywne")
+
+[node name="Platform1" parent="World/Level" unique_id=670554023 instance=ExtResource("4_iywne")]
+z_index = 1
+position = Vector2(122, 131)
+
+[node name="Platform2" parent="World/Level" unique_id=2009007275 instance=ExtResource("4_iywne")]
+z_index = 1
+position = Vector2(95, 49)
+
+[node name="Platform3" parent="World/Level" unique_id=1631744986 instance=ExtResource("4_iywne")]
+z_index = 1
+position = Vector2(237, 87)
+
+[node name="Player" parent="World" unique_id=1031678116 instance=ExtResource("4_p57ef")]
+position = Vector2(27, 108)
